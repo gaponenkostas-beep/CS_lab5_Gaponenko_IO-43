@@ -1,0 +1,25 @@
+# Reading C:/altera/91/modelsim_ase/tcl/vsim/pref.tcl 
+# Loading project Lab5
+# Compile of Lab5.v was successful.
+vsim work.multiplexer
+# vsim work.multiplexer 
+# Loading work.multiplexer
+add wave \
+{sim:/multiplexer/D0 } \
+{sim:/multiplexer/D1 } \
+{sim:/multiplexer/D2 } \
+{sim:/multiplexer/D3 } \
+{sim:/multiplexer/A1 } \
+{sim:/multiplexer/A0 } \
+{sim:/multiplexer/Q } 
+do C:/altera/91/modelsim_ase/examples/Untitled-1.do
+run -all
+# Load canceled
+add wave \
+{sim:/multiplexer/D0 } \
+{sim:/multiplexer/D1 } \
+{sim:/multiplexer/D2 } \
+{sim:/multiplexer/D3 } \
+{sim:/multiplexer/A1 } \
+{sim:/multiplexer/A0 } \
+{sim:/multiplexer/Q } 
